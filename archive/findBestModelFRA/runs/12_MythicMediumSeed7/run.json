@@ -1,0 +1,125 @@
+{
+  "name": "12_MythicMediumSeed7",
+  "train": {
+    "data_dir": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\trainingData\\.holdout10\\Mythic",
+    "output_dir": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\runs\\12_MythicMediumSeed7",
+    "epochs": 25,
+    "batch_size": 2048,
+    "hidden_dim": 256,
+    "hidden_layers": 2,
+    "dropout": 0.15,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.02,
+    "choice_weighting": false,
+    "val_fraction": 0.1,
+    "seed": 42,
+    "device": "auto",
+    "amp": false,
+    "num_threads": 2,
+    "grad_clip": 1.0,
+    "lr_patience": 3,
+    "min_lr": 1e-06,
+    "patience": 4,
+    "log_every": 0,
+    "save_every": 0,
+    "limit_chunks": null,
+    "max_train_batches": null,
+    "max_val_batches": null,
+    "resume": null
+  },
+  "init_seed": 7,
+  "init_checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+  "init_checkpoint_sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+  "validation_data_dir": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\trainingData\\.holdout10\\Mythic",
+  "benchmark_fingerprint": "4fcea8d21abc44622c4b4e2c6d80b4235c0c92bddcc37a4ff2bced2ddbb8e253",
+  "selection": "validation_top1_then_validation_nll",
+  "train_config": {
+    "data_dir": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\trainingData\\.holdout10\\Mythic",
+    "output_dir": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\runs\\12_MythicMediumSeed7",
+    "epochs": 25,
+    "batch_size": 2048,
+    "hidden_dim": 256,
+    "hidden_layers": 2,
+    "dropout": 0.15,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.02,
+    "choice_weighting": false,
+    "val_fraction": 0.1,
+    "seed": 42,
+    "device": "auto",
+    "amp": false,
+    "num_threads": 2,
+    "grad_clip": 1.0,
+    "lr_patience": 3,
+    "min_lr": 1e-06,
+    "patience": 4,
+    "log_every": 0,
+    "save_every": 0,
+    "limit_chunks": null,
+    "max_train_batches": null,
+    "max_val_batches": null,
+    "resume": null
+  },
+  "model_kwargs": {
+    "num_cards": 295,
+    "hidden_dim": 256,
+    "hidden_layers": 2,
+    "dropout": 0.15,
+    "max_packs": 3,
+    "max_picks": 14,
+    "max_pool_cards": 42,
+    "max_pack_cards": 14
+  },
+  "parameters": 295115,
+  "split": {
+    "train_rows": 57581,
+    "val_rows": 6006,
+    "rows_with_second_pick": 0,
+    "train_drafts": 1371,
+    "val_drafts": 143
+  },
+  "audit": {
+    "drafts": 1514,
+    "benchmark_drafts": 154,
+    "overlap": 0,
+    "draft_ids_sha256": "94f2124e6289c5317fc55267b3a50e017dd310a3f9e9522cb55f978ad2ba6a74",
+    "data_fingerprint": "937923bbb30ef93c3aeca29e02a324e7a77b0b850ff4d0c9f291d27657080cdd"
+  },
+  "initial_source_audit": {
+    "drafts": 50985,
+    "benchmark_drafts": 154,
+    "overlap": 0,
+    "draft_ids_sha256": "49b9c37db91d1d492542895f71fce66c2e34c76642560a76e0285416f9b2b735",
+    "data_fingerprint": "189b9e0cff303f9e409781a65e5ecbead1c3feb161b2e835d7e232379a41a9e5"
+  },
+  "initialization_lineage": [
+    {
+      "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+      "checkpoint_sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+      "audit": {
+        "drafts": 50985,
+        "benchmark_drafts": 154,
+        "overlap": 0,
+        "draft_ids_sha256": "49b9c37db91d1d492542895f71fce66c2e34c76642560a76e0285416f9b2b735",
+        "data_fingerprint": "189b9e0cff303f9e409781a65e5ecbead1c3feb161b2e835d7e232379a41a9e5"
+      },
+      "training_validation_overlap": 0
+    }
+  ],
+  "validation_audit": {
+    "drafts": 1514,
+    "benchmark_drafts": 154,
+    "overlap": 0,
+    "draft_ids_sha256": "94f2124e6289c5317fc55267b3a50e017dd310a3f9e9522cb55f978ad2ba6a74",
+    "data_fingerprint": "937923bbb30ef93c3aeca29e02a324e7a77b0b850ff4d0c9f291d27657080cdd"
+  },
+  "selection_split": {
+    "train_rows": 57581,
+    "val_rows": 6006,
+    "rows_with_second_pick": 0,
+    "train_drafts": 1371,
+    "val_drafts": 143
+  }
+}

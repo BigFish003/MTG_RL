@@ -1,0 +1,650 @@
+{
+  "created_at_utc": "2026-11-04T01:54:08.059335+00:00",
+  "benchmark": {
+    "path": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\testing\\mythicGames",
+    "rows": 6468,
+    "drafts": 154,
+    "fingerprint": "4fcea8d21abc44622c4b4e2c6d80b4235c0c92bddcc37a4ff2bced2ddbb8e253",
+    "files": [
+      {
+        "name": "draft_test_chunk_0000.npz",
+        "sha256": "1cf067367ccb06d0bc1258e9f73f52f3b0fd37b1d934e13ddbb10328e04aff96"
+      }
+    ],
+    "metadata_sha256": "2a7ba19c853449653020ecfd8819e1daf142587b6a23b7156dd76142816706cd"
+  },
+  "common_validation": {
+    "rows": 6006,
+    "drafts": 143
+  },
+  "inputs": [
+    {
+      "path": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\trainingData\\.holdout10\\Mythic",
+      "fingerprint": "937923bbb30ef93c3aeca29e02a324e7a77b0b850ff4d0c9f291d27657080cdd",
+      "train_rows": 57581,
+      "validation_rows": 6006,
+      "drafts": 1514,
+      "test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "vocabulary_matches_benchmark": true
+    },
+    {
+      "path": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\trainingData\\.holdout10\\All",
+      "fingerprint": "189b9e0cff303f9e409781a65e5ecbead1c3feb161b2e835d7e232379a41a9e5",
+      "train_rows": 1928008,
+      "validation_rows": 213312,
+      "drafts": 50985,
+      "test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "vocabulary_matches_benchmark": true
+    },
+    {
+      "path": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\trainingData\\.holdout10\\Diamond",
+      "fingerprint": "0fc7affac3296327e77750fff11ab6a6e01e266a45d4072bc89c175e5877aaa7",
+      "train_rows": 219402,
+      "validation_rows": 23436,
+      "drafts": 5782,
+      "test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "vocabulary_matches_benchmark": true
+    },
+    {
+      "path": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\data\\HighWinRate",
+      "fingerprint": "11bbbcaa49686b8e94ce767f37bf3bb5b3fecee6f33acd82170a6ae4c6bc349d",
+      "train_rows": 460143,
+      "validation_rows": 53003,
+      "drafts": 12218,
+      "test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "vocabulary_matches_benchmark": true
+    },
+    {
+      "path": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\data\\Platinum",
+      "fingerprint": "7997ee9b5b186512dbafadd3b051fed7a8412c2effdddb18972f440dee0efdbe",
+      "train_rows": 914321,
+      "validation_rows": 98950,
+      "drafts": 24126,
+      "test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "vocabulary_matches_benchmark": true
+    }
+  ],
+  "candidates": [
+    {
+      "name": "01_All64",
+      "completed": true,
+      "epochs_in_snapshot": 12,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [],
+      "checkpoints": {
+        "best": {
+          "epoch": 12,
+          "sha256": "7766f3e108d3fe3a8ee49621cff9dd0dac82bb7a0d28236aa9c611cac726e280",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 12,
+          "sha256": "c2de0fa779185bbb617e00986876e3e7039982dae102799cc6852ca01522665d",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 12,
+      "reported_epochs_completed": 12,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "02_All512",
+      "completed": true,
+      "epochs_in_snapshot": 9,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [],
+      "checkpoints": {
+        "best": {
+          "epoch": 5,
+          "sha256": "8069bb1a1e8f2d7839f07e91533d8b557c526bcdc52c19281da7c4fbc75c5a4b",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 9,
+          "sha256": "7801ca767687eed772e8c6f476ef51f9dcb74efff037008b951c816479a6822d",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 5,
+      "reported_epochs_completed": 9,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "03_Mythic64Strong",
+      "completed": true,
+      "epochs_in_snapshot": 16,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [],
+      "checkpoints": {
+        "best": {
+          "epoch": 12,
+          "sha256": "fc4b71cbf80f989bb241b59d421cb6e1f9421f3f0e4ccb4f7fb7c4396f054036",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 16,
+          "sha256": "2a06ec39a63d3f7e08fe1a8dd923f1d5872d40bb9b52fd41f632cb1fe757af06",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 12,
+      "reported_epochs_completed": 16,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "04_Mythic512",
+      "completed": true,
+      "epochs_in_snapshot": 6,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [],
+      "checkpoints": {
+        "best": {
+          "epoch": 2,
+          "sha256": "a0d0f3a65fd6f2b71d04165349777a1b23ccae91d3c89292ef740570fc16d025",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 6,
+          "sha256": "fe74a47005a580b6f46eafd03e6bbbb04cebd26162744b5b2a5cce8ffe47189f",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 2,
+      "reported_epochs_completed": 6,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "05_AllToMythicSlow",
+      "completed": true,
+      "epochs_in_snapshot": 12,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 11,
+          "sha256": "1dbed18ac237b8a4610e97eee73908efeba39e53cf1f87f74784d7d475350e2c",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 12,
+          "sha256": "336586f528a713ab7ff40f836e02af07f069640ca37f02138a2b3d6aa4117696",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 11,
+      "reported_epochs_completed": 12,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "06_AllToMythicFast",
+      "completed": true,
+      "epochs_in_snapshot": 6,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 2,
+          "sha256": "28dade279afe6453742b1743dbde112935938b7fd73e789f3d996f43da901b66",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 6,
+          "sha256": "aa3d87c7bc51fb4645ef4cc3e2a7cc3726743bb8e611ba190952e93f764799fb",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 2,
+      "reported_epochs_completed": 6,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "07_AllToDiamond",
+      "completed": true,
+      "epochs_in_snapshot": 7,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 3,
+          "sha256": "a7a2a87df6f3517ae82f5d9c94a6557d86d7308bf21c0419a402190a3f25efdd",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 7,
+          "sha256": "60b5287f405f3955b2087cd5a78696ba3fd14e4e285ba058d1beed1606f93e5b",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 3,
+      "reported_epochs_completed": 7,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "08_HighWinRate128",
+      "completed": true,
+      "epochs_in_snapshot": 8,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [],
+      "checkpoints": {
+        "best": {
+          "epoch": 4,
+          "sha256": "c44d0dc588c1bc9304f65b68208cd490fd6c14abf427ba49fdae175c273eae3f",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 8,
+          "sha256": "7ed55f6b75a4056553eb283bc26bb725906dea3c7447275f8a960c926331847d",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 4,
+      "reported_epochs_completed": 8,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "09_MythicMediumEqual",
+      "completed": true,
+      "epochs_in_snapshot": 8,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 4,
+          "sha256": "48b10a7aaae93956ad3a124e62600387b50074852e83afac0bf6ad2769a5b147",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 8,
+          "sha256": "8b5c303a485bb46674820bdf5515b9926c523a2f53e0e23f2fc5d84e12e974ad",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 4,
+      "reported_epochs_completed": 8,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "10_MythicMediumWeighted",
+      "completed": true,
+      "epochs_in_snapshot": 9,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 5,
+          "sha256": "ef47ac4fcb06375c6e88a0ebb9932956e46a3ee19ed671dab8fe2d4c427335ae",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 9,
+          "sha256": "153948849b78172f19010bf124c8b838d2ebbb5dd4a8df2a0a99b8b99739f78d",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 5,
+      "reported_epochs_completed": 9,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "11_MythicSlowRegularized",
+      "completed": true,
+      "epochs_in_snapshot": 26,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 20,
+          "sha256": "d3fc0bdfc290169dbbe549e23a44c50377ffec0437d3e59d99d31e093be492e0",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 26,
+          "sha256": "2df9ba399db17aefbed2ca1c7873f7316f17979ceb94d38e4b92a708e8087381",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 20,
+      "reported_epochs_completed": 26,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "12_MythicMediumSeed7",
+      "completed": true,
+      "epochs_in_snapshot": 8,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 4,
+          "sha256": "2422386067b2e8735c5f7bc2139328f99c49f90fbcda5375caeb431907ad072e",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 8,
+          "sha256": "29ef3e9ca65f913406944aa355a989ae2fc55047dfbb9b6a6092f0c942569c6f",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 4,
+      "reported_epochs_completed": 8,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "13_AllToPlatinum",
+      "completed": true,
+      "epochs_in_snapshot": 8,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 6,
+          "sha256": "ab4d8847493cdef24c0cdab86847058d1f4f2bc233d21320dea74f16dde44f20",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 8,
+          "sha256": "4d959e439ba4ab15d034edbbeaf24ac46f98502441ecd8f06954a723d1478afd",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 6,
+      "reported_epochs_completed": 8,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "14_AllToHighWinRate",
+      "completed": true,
+      "epochs_in_snapshot": 5,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+          "sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 1,
+          "sha256": "c017c00c346501c0eaa9a8e8a9114941256336b1f0c28e48883dd5f29a481ea2",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 5,
+          "sha256": "2b47d363e260c788bf481f998da510839e153c4c2d668aa10c536b0a4d22241e",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 1,
+      "reported_epochs_completed": 5,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "15_All128Equal",
+      "completed": true,
+      "epochs_in_snapshot": 11,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [],
+      "checkpoints": {
+        "best": {
+          "epoch": 7,
+          "sha256": "fae8a2f2ae8970daf2545255430ed7a22942aeeb8505b025bcd3ebceec9b4e6f",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 11,
+          "sha256": "713a361a581008a216a30058e83d5b7d61644f8f2d355f88f19d4fd2f60a5968",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 7,
+      "reported_epochs_completed": 11,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "16_All64ToMythic",
+      "completed": true,
+      "epochs_in_snapshot": 12,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\runs\\01_All64\\FRA_draftscorer_best.pt",
+          "sha256": "7766f3e108d3fe3a8ee49621cff9dd0dac82bb7a0d28236aa9c611cac726e280",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 7,
+          "sha256": "84e72cccae85c4842ec1b33cd6d4db9abfaf5f0f647ce1015464b8aafa8c050c",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 12,
+          "sha256": "52bf899bc7892579b428a31871a39c5c21604251288352d24dc6578d280829d1",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 7,
+      "reported_epochs_completed": 12,
+      "selection_reporting_verified": true
+    },
+    {
+      "name": "17_All64ToDiamond",
+      "completed": true,
+      "epochs_in_snapshot": 9,
+      "source_test_overlap": 0,
+      "train_common_validation_overlap": 0,
+      "seed42_validation10": true,
+      "common_mythic_selection": true,
+      "benchmark_fingerprint_matches": true,
+      "initializer_lineage": [
+        {
+          "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\runs\\01_All64\\FRA_draftscorer_best.pt",
+          "sha256": "7766f3e108d3fe3a8ee49621cff9dd0dac82bb7a0d28236aa9c611cac726e280",
+          "checks": {
+            "seed42_validation10": true,
+            "fingerprint_matches": true,
+            "vocabulary_matches_benchmark": true,
+            "source_test_overlap": 0,
+            "source_train_common_validation_overlap": 0
+          }
+        }
+      ],
+      "checkpoints": {
+        "best": {
+          "epoch": 4,
+          "sha256": "76350b85877e2211e7abe46b207decef81b24b9ef2f1b259c05be77ea642c1bf",
+          "vocabulary_verified": true
+        },
+        "last": {
+          "epoch": 9,
+          "sha256": "2cd8c5a296440336cdb444d8e46ce0cc077004b0fb42fa7267a542ae85b695bf",
+          "vocabulary_verified": true
+        }
+      },
+      "reported_best_epoch": 4,
+      "reported_epochs_completed": 9,
+      "selection_reporting_verified": true
+    }
+  ],
+  "failures": [],
+  "limitation": "Repeated benchmark-guided model search introduces selection optimism even with zero training overlap."
+}

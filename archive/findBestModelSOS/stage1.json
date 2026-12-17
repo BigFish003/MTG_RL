@@ -1,0 +1,74 @@
+{
+  "benchmark": "findBestModelSOS/mythicGames",
+  "defaults": {
+    "num_threads": 2,
+    "log_every": 0,
+    "patience": 4
+  },
+  "experiments": [
+    {
+      "name": "01_All64",
+      "data_dir": "findBestModelSOS/data/All",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "train": {
+        "hidden_dim": 64,
+        "epochs": 12
+      }
+    },
+    {
+      "name": "02_All256",
+      "data_dir": "findBestModelSOS/data/All",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "train": {
+        "hidden_dim": 256,
+        "epochs": 10
+      }
+    },
+    {
+      "name": "03_Mythic128",
+      "data_dir": "findBestModelSOS/data/Mythic",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "train": {
+        "hidden_dim": 128,
+        "epochs": 16
+      }
+    },
+    {
+      "name": "04_Mythic512",
+      "data_dir": "findBestModelSOS/data/Mythic",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "train": {
+        "hidden_dim": 512,
+        "epochs": 12
+      }
+    },
+    {
+      "name": "05_Platinum128",
+      "data_dir": "findBestModelSOS/data/Platinum",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "train": {
+        "hidden_dim": 128,
+        "epochs": 10
+      }
+    },
+    {
+      "name": "06_Wins3_128",
+      "data_dir": "findBestModelSOS/data/Wins3",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "train": {
+        "hidden_dim": 128,
+        "epochs": 10
+      }
+    },
+    {
+      "name": "07_All512Shallow",
+      "data_dir": "findBestModelSOS/data/All",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "train": {
+        "hidden_dim": 512,
+        "hidden_layers": 1,
+        "epochs": 10
+      }
+    }
+  ]
+}

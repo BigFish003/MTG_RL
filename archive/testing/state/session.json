@@ -1,0 +1,44 @@
+{
+  "format": "mtg-ocr-draft-session",
+  "schema_version": 1,
+  "seed_pool": {
+    "Essence Burn": 1,
+    "Koth of the Homestead": 1,
+    "Mindseeker Oculus": 1,
+    "No Admittance": 1,
+    "Room of Refuge": 1,
+    "Saheeli, Consul of Oversight": 1,
+    "Semester Foreseer": 1,
+    "Shatterwing Pegasus": 1,
+    "Surgical Precision": 1,
+    "Unflinching Hortimancer": 1,
+    "Vigorbloom Annex": 1,
+    "Way of the Healer": 1,
+    "Way of the Mentor": 1,
+    "Yargle, Goliath of Otaria": 1
+  },
+  "events": [],
+  "current_stage": [
+    2,
+    1
+  ],
+  "current_cards": {
+    "1": "Variable Chaser",
+    "2": "Vraska, the Cutting Glare",
+    "3": "Saheeli, Consul of Oversight",
+    "4": "Heartwood Crafter",
+    "5": "Prudent Fateseer",
+    "6": "Saheeli, Jewel of Avishkar",
+    "7": "Graft Surgeon",
+    "8": "Icy Reception",
+    "9": "Semester Foreseer",
+    "10": "Artifist Acumen",
+    "11": "Whiplash Wordsmith",
+    "12": "Ferocity of the Hunt",
+    "13": "Emergency Phytomedic",
+    "14": "Formidable Commons"
+  },
+  "planned": [
+    5
+  ]
+}

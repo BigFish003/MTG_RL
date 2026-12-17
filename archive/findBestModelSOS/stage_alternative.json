@@ -1,0 +1,32 @@
+{
+  "benchmark": "findBestModelSOS/mythicGames",
+  "defaults": {
+    "num_threads": 2,
+    "patience": 4,
+    "log_every": 0
+  },
+  "experiments": [
+    {
+      "name": "16_AlternativeToMythic",
+      "data_dir": "findBestModelSOS/data/Mythic",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "init_checkpoint": "findBestModelSOS/runs/01_All64/SOS_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 15,
+        "choice_weighting": false
+      }
+    },
+    {
+      "name": "17_AlternativeToDiamond",
+      "data_dir": "findBestModelSOS/data/Diamond",
+      "validation_data_dir": "findBestModelSOS/data/Mythic",
+      "init_checkpoint": "findBestModelSOS/runs/01_All64/SOS_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 15,
+        "choice_weighting": false
+      }
+    }
+  ]
+}

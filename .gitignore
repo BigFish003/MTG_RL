@@ -1,0 +1,8 @@
+__pycache__/
+.test-draft-clean-*/
+.venv/
+rawData/
+trainingData/
+models/
+testing/state/
+testing/.test-*/

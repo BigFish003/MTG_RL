@@ -1,0 +1,13 @@
+Checked chunk 1/4: 89,878 train, 10,122 validation rows
+Checked chunk 2/4: 89,668 train, 10,332 validation rows
+Checked chunk 3/4: 89,542 train, 10,458 validation rows
+Checked chunk 4/4: 19,153 train, 2,604 validation rows
+Checked chunk 1/4: 89,878 train, 10,122 validation rows
+Checked chunk 2/4: 89,668 train, 10,332 validation rows
+Checked chunk 3/4: 89,542 train, 10,458 validation rows
+Checked chunk 4/4: 19,153 train, 2,604 validation rows
+Epoch 1/12 train 65.919% validation 68.212% NLL 0.8426
+Epoch 2/12 train 70.956% validation 67.991% NLL 0.8434
+Epoch 3/12 train 73.441% validation 67.753% NLL 0.8522
+Epoch 4/12 train 76.998% validation 67.783% NLL 0.8849
+Epoch 5/12 train 79.778% validation 65.786% NLL 0.9294

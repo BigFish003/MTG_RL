@@ -1,0 +1,41 @@
+{
+  "format": "mtg-ocr-draft-session",
+  "schema_version": 1,
+  "seed_pool": {},
+  "events": [
+    {
+      "stage": [
+        1,
+        1
+      ],
+      "slots": [
+        8
+      ],
+      "names": [
+        "Mindseeker Oculus"
+      ]
+    }
+  ],
+  "current_stage": [
+    1,
+    2
+  ],
+  "current_cards": {
+    "1": "Way of the Healer",
+    "2": "Proft, Consulting Detective",
+    "3": "Way of the Necromancer",
+    "4": "Hunter's Axe",
+    "5": "Hexhaven Dueling Arena",
+    "6": "Hexhaven Battalion",
+    "7": "Semester Foreseer",
+    "8": "Rampart Hunter",
+    "9": "Heartstring Puller",
+    "10": "Tethermage's Advantage",
+    "11": "Emergency Phytomedic",
+    "12": "Room of Refuge",
+    "13": "Vigorbloom Annex"
+  },
+  "planned": [
+    1
+  ]
+}

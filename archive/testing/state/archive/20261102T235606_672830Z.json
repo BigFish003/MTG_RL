@@ -1,0 +1,21 @@
+{
+  "format": "mtg-ocr-draft-session",
+  "schema_version": 1,
+  "seed_pool": {
+    "Koth of the Homestead": 1,
+    "Mindseeker Oculus": 1,
+    "No Admittance": 1,
+    "Room of Refuge": 1,
+    "Saheeli, Consul of Oversight": 1,
+    "Surgical Precision": 1,
+    "Unflinching Hortimancer": 1,
+    "Vigorbloom Annex": 1,
+    "Way of the Healer": 1,
+    "Way of the Mentor": 1,
+    "Semester Foreseer": 1
+  },
+  "events": [],
+  "current_stage": null,
+  "current_cards": {},
+  "planned": []
+}

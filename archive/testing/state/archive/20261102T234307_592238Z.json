@@ -1,0 +1,37 @@
+{
+  "format": "mtg-ocr-draft-session",
+  "schema_version": 1,
+  "seed_pool": {
+    "Mindseeker Oculus": 1,
+    "Way of the Healer": 1
+  },
+  "events": [
+    {
+      "stage": [
+        1,
+        3
+      ],
+      "slots": [
+        5
+      ],
+      "names": [
+        "Surgical Precision"
+      ]
+    },
+    {
+      "stage": [
+        1,
+        4
+      ],
+      "slots": [
+        1
+      ],
+      "names": [
+        "Saheeli, Consul of Oversight"
+      ]
+    }
+  ],
+  "current_stage": null,
+  "current_cards": {},
+  "planned": []
+}

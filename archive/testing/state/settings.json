@@ -1,0 +1,35 @@
+{
+  "mode": "Assume recommendation",
+  "set_code": "FRA",
+  "tesseract": "",
+  "title_hint": "MTGA",
+  "strict_count": true,
+  "topmost": false,
+  "model": "AllToPlatinum\\FRA_draftscorer_best.pt",
+  "layout": {
+    "center_x": 0.38973214285714286,
+    "pitch_x": 0.10357142857142859,
+    "title_width": 0.07053571428571431,
+    "title_height": 0.015873015873015872,
+    "row_y": [
+      0.17619047619047618,
+      0.42380952380952375,
+      0.673015873015873
+    ],
+    "row_offsets": [
+      0.0,
+      0.0017857142857143071,
+      0.0008928571428571674
+    ],
+    "stage_rect": [
+      0.3473214285714285,
+      0.12063492063492062,
+      0.4107142857142857,
+      0.146031746031746
+    ],
+    "reference_columns": 5,
+    "fixed_columns": 5,
+    "pack_size": 14,
+    "picks_per_action": 1
+  }
+}

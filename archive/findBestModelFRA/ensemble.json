@@ -1,0 +1,89 @@
+{
+  "name": "ensemble/top3_by_validation",
+  "combination": "mean_of_legal_card_probabilities",
+  "members": [
+    {
+      "model": "search/16_All64ToMythic",
+      "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\runs\\16_All64ToMythic\\FRA_draftscorer_best.pt",
+      "sha256": "84e72cccae85c4842ec1b33cd6d4db9abfaf5f0f647ce1015464b8aafa8c050c",
+      "weight": 0.3333333333333333
+    },
+    {
+      "model": "search/07_AllToDiamond",
+      "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\runs\\07_AllToDiamond\\FRA_draftscorer_best.pt",
+      "sha256": "a7a2a87df6f3517ae82f5d9c94a6557d86d7308bf21c0419a402190a3f25efdd",
+      "weight": 0.3333333333333333
+    },
+    {
+      "model": "search/17_All64ToDiamond",
+      "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\findBestModel\\runs\\17_All64ToDiamond\\FRA_draftscorer_best.pt",
+      "sha256": "76350b85877e2211e7abe46b207decef81b24b9ef2f1b259c05be77ea642c1bf",
+      "weight": 0.3333333333333333
+    }
+  ],
+  "selection": "top_members_by_common_mythic_validation_top1_then_size_by_top1_and_nll",
+  "validation_data": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\trainingData\\.holdout10\\Mythic",
+  "validation_seed": 42,
+  "validation_fraction": 0.1,
+  "validation_picks": 6006,
+  "validation_drafts": 143,
+  "candidates": [
+    {
+      "members": [
+        "search/16_All64ToMythic",
+        "search/07_AllToDiamond"
+      ],
+      "validation": {
+        "loss": 0.8404803204607892,
+        "top1": 0.6788211788211789,
+        "top3": 0.9460539460539461,
+        "mrr": 0.812365369005994,
+        "nontrivial_top1": 0.6541151156535772,
+        "nontrivial_rows": 5577,
+        "rows": 6006,
+        "batches": 1,
+        "seconds": 0.0
+      }
+    },
+    {
+      "members": [
+        "search/16_All64ToMythic",
+        "search/07_AllToDiamond",
+        "search/17_All64ToDiamond"
+      ],
+      "validation": {
+        "loss": 0.8402013026036463,
+        "top1": 0.6804861804861805,
+        "top3": 0.9462204462204462,
+        "mrr": 0.8132153491040209,
+        "nontrivial_top1": 0.6559081943697328,
+        "nontrivial_rows": 5577,
+        "rows": 6006,
+        "batches": 1,
+        "seconds": 0.0
+      }
+    }
+  ],
+  "selected_validation": {
+    "loss": 0.8402013026036463,
+    "top1": 0.6804861804861805,
+    "top3": 0.9462204462204462,
+    "mrr": 0.8132153491040209,
+    "nontrivial_top1": 0.6559081943697328,
+    "nontrivial_rows": 5577,
+    "rows": 6006,
+    "batches": 1,
+    "seconds": 0.0
+  },
+  "test": {
+    "loss": 0.8330071330733998,
+    "top1": 0.6842918985776129,
+    "top3": 0.9424860853432282,
+    "mrr": 0.813925889958256,
+    "nontrivial_top1": 0.66000666000666,
+    "nontrivial_rows": 6006,
+    "rows": 6468,
+    "batches": 1,
+    "seconds": 0.0
+  }
+}

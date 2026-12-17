@@ -1,0 +1,85 @@
+{
+  "defaults": {
+    "num_threads": 2,
+    "patience": 4,
+    "log_every": 0
+  },
+  "experiments": [
+    {
+      "name": "09_MythicMediumEqual",
+      "data_dir": "trainingData/.holdout10/Mythic",
+      "validation_data_dir": "trainingData/.holdout10/Mythic",
+      "init_checkpoint": "models/All/FRA_draftscorer_20261103_150041_728839/FRA_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0003,
+        "choice_weighting": false,
+        "epochs": 25
+      }
+    },
+    {
+      "name": "10_MythicMediumWeighted",
+      "data_dir": "trainingData/.holdout10/Mythic",
+      "validation_data_dir": "trainingData/.holdout10/Mythic",
+      "init_checkpoint": "models/All/FRA_draftscorer_20261103_150041_728839/FRA_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0003,
+        "epochs": 25
+      }
+    },
+    {
+      "name": "11_MythicSlowRegularized",
+      "data_dir": "trainingData/.holdout10/Mythic",
+      "validation_data_dir": "trainingData/.holdout10/Mythic",
+      "init_checkpoint": "models/All/FRA_draftscorer_20261103_150041_728839/FRA_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0001,
+        "dropout": 0.3,
+        "weight_decay": 0.01,
+        "epochs": 35,
+        "patience": 6
+      }
+    },
+    {
+      "name": "12_MythicMediumSeed7",
+      "data_dir": "trainingData/.holdout10/Mythic",
+      "validation_data_dir": "trainingData/.holdout10/Mythic",
+      "init_checkpoint": "models/All/FRA_draftscorer_20261103_150041_728839/FRA_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0003,
+        "choice_weighting": false,
+        "epochs": 25
+      },
+      "init_seed": 7
+    },
+    {
+      "name": "13_AllToPlatinum",
+      "data_dir": "findBestModel/data/Platinum",
+      "validation_data_dir": "trainingData/.holdout10/Mythic",
+      "init_checkpoint": "models/All/FRA_draftscorer_20261103_150041_728839/FRA_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 8
+      }
+    },
+    {
+      "name": "14_AllToHighWinRate",
+      "data_dir": "findBestModel/data/HighWinRate",
+      "validation_data_dir": "trainingData/.holdout10/Mythic",
+      "init_checkpoint": "models/All/FRA_draftscorer_20261103_150041_728839/FRA_draftscorer_best.pt",
+      "train": {
+        "lr": 0.0001,
+        "epochs": 8
+      }
+    },
+    {
+      "name": "15_All128Equal",
+      "data_dir": "trainingData/.holdout10/All",
+      "validation_data_dir": "trainingData/.holdout10/Mythic",
+      "train": {
+        "hidden_dim": 128,
+        "choice_weighting": false,
+        "epochs": 12
+      }
+    }
+  ]
+}

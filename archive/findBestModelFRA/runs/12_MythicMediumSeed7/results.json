@@ -1,0 +1,75 @@
+{
+  "name": "12_MythicMediumSeed7",
+  "best_epoch": 4,
+  "epochs_completed": 8,
+  "parameters": 295115,
+  "split": {
+    "train_rows": 57581,
+    "val_rows": 6006,
+    "rows_with_second_pick": 0,
+    "train_drafts": 1371,
+    "val_drafts": 143
+  },
+  "audit": {
+    "drafts": 1514,
+    "benchmark_drafts": 154,
+    "overlap": 0,
+    "draft_ids_sha256": "94f2124e6289c5317fc55267b3a50e017dd310a3f9e9522cb55f978ad2ba6a74",
+    "data_fingerprint": "937923bbb30ef93c3aeca29e02a324e7a77b0b850ff4d0c9f291d27657080cdd"
+  },
+  "initial_source_audit": {
+    "drafts": 50985,
+    "benchmark_drafts": 154,
+    "overlap": 0,
+    "draft_ids_sha256": "49b9c37db91d1d492542895f71fce66c2e34c76642560a76e0285416f9b2b735",
+    "data_fingerprint": "189b9e0cff303f9e409781a65e5ecbead1c3feb161b2e835d7e232379a41a9e5"
+  },
+  "initialization_lineage": [
+    {
+      "checkpoint": "C:\\Users\\samth\\source\\repos\\MTG_Draft_Agent_2\\models\\All\\FRA_draftscorer_20261103_150041_728839\\FRA_draftscorer_best.pt",
+      "checkpoint_sha256": "6b2c9cb52cd38d27da83233485007168db1235ba8c70787dd432e1d659bd9104",
+      "audit": {
+        "drafts": 50985,
+        "benchmark_drafts": 154,
+        "overlap": 0,
+        "draft_ids_sha256": "49b9c37db91d1d492542895f71fce66c2e34c76642560a76e0285416f9b2b735",
+        "data_fingerprint": "189b9e0cff303f9e409781a65e5ecbead1c3feb161b2e835d7e232379a41a9e5"
+      },
+      "training_validation_overlap": 0
+    }
+  ],
+  "validation_audit": {
+    "drafts": 1514,
+    "benchmark_drafts": 154,
+    "overlap": 0,
+    "draft_ids_sha256": "94f2124e6289c5317fc55267b3a50e017dd310a3f9e9522cb55f978ad2ba6a74",
+    "data_fingerprint": "937923bbb30ef93c3aeca29e02a324e7a77b0b850ff4d0c9f291d27657080cdd"
+  },
+  "best": {
+    "loss": 0.844340553826289,
+    "top1": 0.6827458256029685,
+    "top3": 0.9390847247990105,
+    "mrr": 0.811753631006735,
+    "nontrivial_top1": 0.6583416583416584,
+    "nontrivial_rows": 6006,
+    "rows": 6468,
+    "batches": 4,
+    "seconds": 0.0
+  },
+  "last": {
+    "loss": 0.84646107727315,
+    "top1": 0.6810451453308596,
+    "top3": 0.9392393320964749,
+    "mrr": 0.8110778044238824,
+    "nontrivial_top1": 0.6565101565101565,
+    "nontrivial_rows": 6006,
+    "rows": 6468,
+    "batches": 4,
+    "seconds": 0.0
+  },
+  "checkpoint_sha256": {
+    "best": "2422386067b2e8735c5f7bc2139328f99c49f90fbcda5375caeb431907ad072e",
+    "last": "29ef3e9ca65f913406944aa355a989ae2fc55047dfbb9b6a6092f0c942569c6f"
+  },
+  "seconds": 15.63849629998731
+}
